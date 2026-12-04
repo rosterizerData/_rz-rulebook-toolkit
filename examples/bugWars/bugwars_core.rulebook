@@ -1,6 +1,6 @@
 {
   "name": "bugWars Core",
-  "revision": "10.12.5",
+  "revision": "10.12.6",
   "game": "bugWars",
   "genre": "sci-fi",
   "publisher": "",
@@ -58,8 +58,8 @@
             "evals": [
               {
                 "actionable": true,
-                "min": 1,
-                "not": false,
+                "value": "",
+                "not": true,
                 "operator": "AND",
                 "paths": [
                   [
@@ -7138,8 +7138,8 @@
               },
               {
                 "actionable": true,
-                "min": 1,
-                "not": false,
+                "value": "",
+                "not": true,
                 "operator": "AND",
                 "paths": [
                   [
@@ -7188,8 +7188,8 @@
               },
               {
                 "actionable": true,
-                "min": 1,
-                "not": false,
+                "value": "",
+                "not": true,
                 "operator": "AND",
                 "paths": [
                   [
@@ -7467,8 +7467,8 @@
             "evals": [
               {
                 "actionable": true,
-                "min": 1,
-                "not": false,
+                "value": "",
+                "not": true,
                 "operator": "AND",
                 "paths": [
                   [

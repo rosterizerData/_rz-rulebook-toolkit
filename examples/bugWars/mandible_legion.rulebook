@@ -1,6 +1,6 @@
 {
   "name": "Mandible Legion",
-  "revision": "10.12.41",
+  "revision": "10.12.42",
   "game": "bugWars",
   "genre": "sci-fi",
   "publisher": "",
@@ -1774,8 +1774,8 @@
             "evals": [
               {
                 "actionable": true,
-                "min": 1,
-                "not": false,
+                "value": "",
+                "not": true,
                 "operator": "AND",
                 "paths": [
                   [
